@@ -138,9 +138,6 @@ pip install keras tensorflow numpy pillow matplotlib
 
 Krizhevsky, A., Sutskever, I., Hinton, G. E. (2012). *ImageNet Classification with Deep Convolutional Neural Networks.* Advances in Neural Information Processing Systems (NeurIPS).
 
-## License
-
-[Choose a license, for example MIT.]
 
 ## Authour
 
